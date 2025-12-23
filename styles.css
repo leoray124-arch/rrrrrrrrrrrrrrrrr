@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #121212; /* أسود فحمي */
+    color: #D1D1D1; /* نص رمادي فاتح */
+}
+
+/* الحاوية */
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 60px auto;
+}
+
+/* العنوان الرئيسي */
+h1 {
+    color: #B08968; /* بني دافي */
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* العناوين الفرعية */
+h2 {
+    color: #A3A3A3;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* النص */
+p {
+    color: #CFCFCF;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* كرت */
+.section {
+    background-color: #1E1E1E; /* رمادي غامق */
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 30px;
+}
+
+/* كود */
+pre {
+    background-color: #181818;
+    color: #E5E5E5;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+/* روابط */
+a {
+    color: #B08968;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* زر */
+button {
+    background-color: #3A3A3A;
+    color: #EDEDED;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 25px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4A4A4A;
+}
+
+/* صور */
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
+} 
+
+.arrow { 
+    position: absolute;
+transform:translateX(-5.5rem)translateY(1.5rem) ;
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+}
+
+.name { 
+    font-size: 3rem;
+color: #CFCFCF;
+
+}
+
+.title {
+font-size: 4rem;
+color: #B08968;
+}
+
+.hero { display: flex ;
+    justify-content: center;
+    margin: 5rem auto;
+    max-width: 1200px ;
+}
+    .arrow { 
+    position: absolute;
+transform:translateX(-5.5rem)translateY(1.5rem) ;
+    }
+    .herosub { 
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem ;
+    }
+        hr {
+            opacity: 10% ;
+
+        }
+        .arrow { 
+    position: absolute;
+transform:translateX(-5.5rem)translateY(1.5rem) ;
+    }
+    .herosub { 
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem ;
+    }
+        hr {
+            opacity: 10% ;
+
+        }
+         .arrow {
+            width: 122;
+         }
+           .arrow { 
+    position: absolute;
+transform:te
+
+    }
+    .hero { display: flex ;
+    justify-content: center;
+    margin: 5rem auto;
+    max-width: 1200px ;
+}
+ .arrow { 
+    position: absolute;
+transform: translateX(31.5rem) translateY(15.0rem)
+
+ }
+ .p   {
+     position: absolute;
+
+transform: translateX(-43rem) translateY(20rem)
+ }
+@media (max-width: 1023px) {
+  header {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  .heroImg {
+    width: 400px;
+  }
+  .name,
+  .title {
+    font-size: 2rem;
+  }
+  .arrow {
+    display: none;
+  }
+  .aboutMe {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2rem;
+  }
+  .textContainer {
+    align-items: center;
+    margin: 0rem 5rem;
+    gap: 1rem;
+  }
+  .aboutName,
+  .aboutTitle {
+    font-size: 2rem;
+  }
+  .light {
+    width: 60px;
+  }
+  .aboutMeImg {
+    width: 400px;
+  }
+  .works {
+    padding: 0;
+  }
+  .worksContainer {
+    padding: 5rem 0rem;
+    gap: 3rem;
+  }
+  .projectTitle {
+    margin-left: 1rem;
+  }
+  .works ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .contactContainer {
+    margin: 10rem 5rem;
+    gap: 2rem;
+  }
+  .contact {
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 0;
+  }
+}
